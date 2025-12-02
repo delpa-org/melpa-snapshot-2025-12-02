@@ -1,0 +1,15 @@
+ • Building package find-by-pinyin-dired (from github:redguardtoo/find-by-pinyin-dired)...
+Updating /mnt/store/melpa/working/find-by-pinyin-dired/
+Checking out 3b4781148dddc84a701ad76c0934ed991ecd59d5
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/find-by-pinyin-dired/
+  to /tmp/find-by-pinyin-diredQ2WG1A/find-by-pinyin-dired-20180210.218
+    find-by-pinyin-dired.el -> find-by-pinyin-dired.el
+Created find-by-pinyin-dired-20180210.218.tar containing:
+  find-by-pinyin-dired-20180210.218/
+  find-by-pinyin-dired-20180210.218/find-by-pinyin-dired-pkg.el
+  find-by-pinyin-dired-20180210.218/find-by-pinyin-dired.el
+ ✓ Success:
+  2025-12-02T01:37:59+0000  find-by-pinyin-dired-20180210.218.entry
+  2025-12-02T01:37:59+0000  find-by-pinyin-dired-20180210.218.tar
+Built find-by-pinyin-dired in 3.538s, finished at 2025-12-02T01:38:00+0000

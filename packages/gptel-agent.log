@@ -1,0 +1,26 @@
+ • Building package gptel-agent (from github:karthink/gptel-agent)...
+Updating /mnt/store/melpa/working/gptel-agent/
+Checking out 320c6327a16d0792409f6901234dbdf9611cc613
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/gptel-agent/
+  to /tmp/gptel-agentmoPV0W/gptel-agent-20251126.723
+    gptel-agent-tools-introspection.el -> gptel-agent-tools-introspection.el
+    gptel-agent-tools.el -> gptel-agent-tools.el
+    gptel-agent.el -> gptel-agent.el
+    agents => agents
+Created gptel-agent-20251126.723.tar containing:
+  gptel-agent-20251126.723/
+  gptel-agent-20251126.723/agents/
+  gptel-agent-20251126.723/agents/executor.md
+  gptel-agent-20251126.723/agents/gptel-agent.md
+  gptel-agent-20251126.723/agents/gptel-plan.md
+  gptel-agent-20251126.723/agents/introspector.md
+  gptel-agent-20251126.723/agents/researcher.md
+  gptel-agent-20251126.723/gptel-agent-pkg.el
+  gptel-agent-20251126.723/gptel-agent-tools-introspection.el
+  gptel-agent-20251126.723/gptel-agent-tools.el
+  gptel-agent-20251126.723/gptel-agent.el
+ ✓ Success:
+  2025-12-02T01:44:52+0000  gptel-agent-20251126.723.entry
+  2025-12-02T01:44:52+0000  gptel-agent-20251126.723.tar
+Built gptel-agent in 5.590s, finished at 2025-12-02T01:44:54+0000

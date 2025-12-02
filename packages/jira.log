@@ -1,0 +1,41 @@
+ • Building package jira (from github:unmonoqueteclea/jira.el)...
+Updating /mnt/store/melpa/working/jira/
+Checking out 751c623354802bc6bb46242eda9e7e48f2861089
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/jira/
+  to /tmp/jiraEIyjRA/jira-20251129.1652
+    jira-actions.el -> jira-actions.el
+    jira-api.el -> jira-api.el
+    jira-complete.el -> jira-complete.el
+    jira-detail.el -> jira-detail.el
+    jira-doc.el -> jira-doc.el
+    jira-edit.el -> jira-edit.el
+    jira-export.el -> jira-export.el
+    jira-fmt.el -> jira-fmt.el
+    jira-issues.el -> jira-issues.el
+    jira-table.el -> jira-table.el
+    jira-tempo.el -> jira-tempo.el
+    jira-users.el -> jira-users.el
+    jira-utils.el -> jira-utils.el
+    jira.el -> jira.el
+Created jira-20251129.1652.tar containing:
+  jira-20251129.1652/
+  jira-20251129.1652/jira-actions.el
+  jira-20251129.1652/jira-api.el
+  jira-20251129.1652/jira-complete.el
+  jira-20251129.1652/jira-detail.el
+  jira-20251129.1652/jira-doc.el
+  jira-20251129.1652/jira-edit.el
+  jira-20251129.1652/jira-export.el
+  jira-20251129.1652/jira-fmt.el
+  jira-20251129.1652/jira-issues.el
+  jira-20251129.1652/jira-pkg.el
+  jira-20251129.1652/jira-table.el
+  jira-20251129.1652/jira-tempo.el
+  jira-20251129.1652/jira-users.el
+  jira-20251129.1652/jira-utils.el
+  jira-20251129.1652/jira.el
+ ✓ Success:
+  2025-12-01T23:25:14+0000  jira-20251129.1652.entry
+  2025-12-01T23:25:14+0000  jira-20251129.1652.tar
+Built jira in 4.061s, finished at 2025-12-01T23:25:15+0000

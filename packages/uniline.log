@@ -1,0 +1,24 @@
+ • Building package uniline (from github:tbanel/uniline)...
+Updating /mnt/store/melpa/working/uniline/
+Checking out 111930d8c4965e3447deb1d0b5e027d064d81798
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/uniline/
+  to /tmp/unilineWtAQtb/uniline-20251123.1415
+    uniline-core.el -> uniline-core.el
+    uniline-hydra.el -> uniline-hydra.el
+    uniline-transient.el -> uniline-transient.el
+    uniline.el -> uniline.el
+    uniline.info -> uniline.info
+Created uniline-20251123.1415.tar containing:
+  uniline-20251123.1415/
+  uniline-20251123.1415/dir
+  uniline-20251123.1415/uniline-core.el
+  uniline-20251123.1415/uniline-hydra.el
+  uniline-20251123.1415/uniline-pkg.el
+  uniline-20251123.1415/uniline-transient.el
+  uniline-20251123.1415/uniline.el
+  uniline-20251123.1415/uniline.info
+ ✓ Success:
+  2025-12-02T00:00:18+0000  uniline-20251123.1415.entry
+  2025-12-02T00:00:18+0000  uniline-20251123.1415.tar
+Built uniline in 4.679s, finished at 2025-12-02T00:00:20+0000

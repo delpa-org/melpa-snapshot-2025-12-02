@@ -1,0 +1,54 @@
+ • Building package semi (from github:emacsmirror/semi)...
+Updating /mnt/store/melpa/working/semi/
+Checking out 21f790d89f0c60d8bc7ae4eabd3091472a0c2931
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/semi/
+  to /tmp/semiwv0Jyj/semi-20251025.2336
+    mail-mime-setup.el -> mail-mime-setup.el
+    mime-edit.el -> mime-edit.el
+    mime-image.el -> mime-image.el
+    mime-mac.el -> mime-mac.el
+    mime-partial.el -> mime-partial.el
+    mime-pgp.el -> mime-pgp.el
+    mime-play.el -> mime-play.el
+    mime-setup.el -> mime-setup.el
+    mime-shr.el -> mime-shr.el
+    mime-signature.el -> mime-signature.el
+    mime-tnef.el -> mime-tnef.el
+    mime-vcard.el -> mime-vcard.el
+    mime-view.el -> mime-view.el
+    mime-w3.el -> mime-w3.el
+    semi-def.el -> semi-def.el
+    semi-setup.el -> semi-setup.el
+    semi.el -> semi.el
+    mime-ui-en.texi -> mime-ui-en.texi
+    mime-ui-ja.texi -> mime-ui-ja.texi
+Generating mime-ui-en.info
+Generating mime-ui-ja.info
+Created semi-20251025.2336.tar containing:
+  semi-20251025.2336/
+  semi-20251025.2336/dir
+  semi-20251025.2336/mail-mime-setup.el
+  semi-20251025.2336/mime-edit.el
+  semi-20251025.2336/mime-image.el
+  semi-20251025.2336/mime-mac.el
+  semi-20251025.2336/mime-partial.el
+  semi-20251025.2336/mime-pgp.el
+  semi-20251025.2336/mime-play.el
+  semi-20251025.2336/mime-setup.el
+  semi-20251025.2336/mime-shr.el
+  semi-20251025.2336/mime-signature.el
+  semi-20251025.2336/mime-tnef.el
+  semi-20251025.2336/mime-ui-en.info
+  semi-20251025.2336/mime-ui-ja.info
+  semi-20251025.2336/mime-vcard.el
+  semi-20251025.2336/mime-view.el
+  semi-20251025.2336/mime-w3.el
+  semi-20251025.2336/semi-def.el
+  semi-20251025.2336/semi-pkg.el
+  semi-20251025.2336/semi-setup.el
+  semi-20251025.2336/semi.el
+ ✓ Success:
+  2025-12-01T23:51:33+0000  semi-20251025.2336.entry
+  2025-12-01T23:51:33+0000  semi-20251025.2336.tar
+Built semi in 7.059s, finished at 2025-12-01T23:51:34+0000

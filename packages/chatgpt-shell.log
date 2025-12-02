@@ -1,0 +1,35 @@
+ • Building package chatgpt-shell (from github:xenodium/chatgpt-shell)...
+Updating /mnt/store/melpa/working/chatgpt-shell/
+Checking out 83b327ba55cd116d892a9b44f00bc65543b7c22e
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/chatgpt-shell/
+  to /tmp/chatgpt-shell7YxL5L/chatgpt-shell-20251119.744
+    chatgpt-shell-anthropic.el -> chatgpt-shell-anthropic.el
+    chatgpt-shell-deepseek.el -> chatgpt-shell-deepseek.el
+    chatgpt-shell-google.el -> chatgpt-shell-google.el
+    chatgpt-shell-kagi.el -> chatgpt-shell-kagi.el
+    chatgpt-shell-ollama.el -> chatgpt-shell-ollama.el
+    chatgpt-shell-openai.el -> chatgpt-shell-openai.el
+    chatgpt-shell-openrouter.el -> chatgpt-shell-openrouter.el
+    chatgpt-shell-perplexity.el -> chatgpt-shell-perplexity.el
+    chatgpt-shell-prompt-compose.el -> chatgpt-shell-prompt-compose.el
+    chatgpt-shell-transient.el -> chatgpt-shell-transient.el
+    chatgpt-shell.el -> chatgpt-shell.el
+Created chatgpt-shell-20251119.744.tar containing:
+  chatgpt-shell-20251119.744/
+  chatgpt-shell-20251119.744/chatgpt-shell-anthropic.el
+  chatgpt-shell-20251119.744/chatgpt-shell-deepseek.el
+  chatgpt-shell-20251119.744/chatgpt-shell-google.el
+  chatgpt-shell-20251119.744/chatgpt-shell-kagi.el
+  chatgpt-shell-20251119.744/chatgpt-shell-ollama.el
+  chatgpt-shell-20251119.744/chatgpt-shell-openai.el
+  chatgpt-shell-20251119.744/chatgpt-shell-openrouter.el
+  chatgpt-shell-20251119.744/chatgpt-shell-perplexity.el
+  chatgpt-shell-20251119.744/chatgpt-shell-pkg.el
+  chatgpt-shell-20251119.744/chatgpt-shell-prompt-compose.el
+  chatgpt-shell-20251119.744/chatgpt-shell-transient.el
+  chatgpt-shell-20251119.744/chatgpt-shell.el
+ ✓ Success:
+  2025-12-02T01:21:51+0000  chatgpt-shell-20251119.744.entry
+  2025-12-02T01:21:51+0000  chatgpt-shell-20251119.744.tar
+Built chatgpt-shell in 7.567s, finished at 2025-12-02T01:21:53+0000

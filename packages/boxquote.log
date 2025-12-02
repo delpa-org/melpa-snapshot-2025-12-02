@@ -1,0 +1,15 @@
+ • Building package boxquote (from github:davep/boxquote.el)...
+Updating /mnt/store/melpa/working/boxquote/
+Checking out 8d6c307ab3b783c5042065d0ae54961adb506484
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/boxquote/
+  to /tmp/boxquoteWggEEc/boxquote-20231216.852
+    boxquote.el -> boxquote.el
+Created boxquote-20231216.852.tar containing:
+  boxquote-20231216.852/
+  boxquote-20231216.852/boxquote-pkg.el
+  boxquote-20231216.852/boxquote.el
+ ✓ Success:
+  2025-12-02T01:19:49+0000  boxquote-20231216.852.entry
+  2025-12-02T01:19:49+0000  boxquote-20231216.852.tar
+Built boxquote in 2.896s, finished at 2025-12-02T01:19:50+0000

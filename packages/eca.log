@@ -1,0 +1,33 @@
+ • Building package eca (from github:editor-code-assistant/eca-emacs)...
+Updating /mnt/store/melpa/working/eca/
+Checking out d7fadb684971d49631e3a58a9ccbbb542783bdbc
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/eca/
+  to /tmp/ecaaOoZNr/eca-20251201.1914
+    eca-api.el -> eca-api.el
+    eca-chat.el -> eca-chat.el
+    eca-completion.el -> eca-completion.el
+    eca-diff.el -> eca-diff.el
+    eca-editor.el -> eca-editor.el
+    eca-mcp.el -> eca-mcp.el
+    eca-process.el -> eca-process.el
+    eca-rewrite.el -> eca-rewrite.el
+    eca-util.el -> eca-util.el
+    eca.el -> eca.el
+Created eca-20251201.1914.tar containing:
+  eca-20251201.1914/
+  eca-20251201.1914/eca-api.el
+  eca-20251201.1914/eca-chat.el
+  eca-20251201.1914/eca-completion.el
+  eca-20251201.1914/eca-diff.el
+  eca-20251201.1914/eca-editor.el
+  eca-20251201.1914/eca-mcp.el
+  eca-20251201.1914/eca-pkg.el
+  eca-20251201.1914/eca-process.el
+  eca-20251201.1914/eca-rewrite.el
+  eca-20251201.1914/eca-util.el
+  eca-20251201.1914/eca.el
+ ✓ Success:
+  2025-12-02T01:31:27+0000  eca-20251201.1914.entry
+  2025-12-02T01:31:27+0000  eca-20251201.1914.tar
+Built eca in 4.603s, finished at 2025-12-02T01:31:28+0000

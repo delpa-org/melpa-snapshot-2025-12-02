@@ -1,0 +1,19 @@
+ • Building package verb (from github:federicotdn/verb)...
+Updating /mnt/store/melpa/working/verb/
+Checking out 600a9bdf82aad7d88c93ba929a7eb94c6a7c0034
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/verb/
+  to /tmp/verbc79bpm/verb-20251026.1520
+    ob-verb.el -> ob-verb.el
+    verb-util.el -> verb-util.el
+    verb.el -> verb.el
+Created verb-20251026.1520.tar containing:
+  verb-20251026.1520/
+  verb-20251026.1520/ob-verb.el
+  verb-20251026.1520/verb-pkg.el
+  verb-20251026.1520/verb-util.el
+  verb-20251026.1520/verb.el
+ ✓ Success:
+  2025-12-02T00:01:14+0000  verb-20251026.1520.entry
+  2025-12-02T00:01:14+0000  verb-20251026.1520.tar
+Built verb in 4.439s, finished at 2025-12-02T00:01:16+0000

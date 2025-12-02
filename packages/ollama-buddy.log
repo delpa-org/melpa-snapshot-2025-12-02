@@ -1,0 +1,40 @@
+ • Building package ollama-buddy (from github:captainflasmr/ollama-buddy)...
+Updating /mnt/store/melpa/working/ollama-buddy/
+Checking out 829bfc32aa3cb28b6f2b60f151cfe1b0b2f761f0
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/ollama-buddy/
+  to /tmp/ollama-buddyXaNec6/ollama-buddy-20250723.759
+    ollama-buddy-awesome.el -> ollama-buddy-awesome.el
+    ollama-buddy-claude.el -> ollama-buddy-claude.el
+    ollama-buddy-core.el -> ollama-buddy-core.el
+    ollama-buddy-curl.el -> ollama-buddy-curl.el
+    ollama-buddy-fabric.el -> ollama-buddy-fabric.el
+    ollama-buddy-gemini.el -> ollama-buddy-gemini.el
+    ollama-buddy-grok.el -> ollama-buddy-grok.el
+    ollama-buddy-openai.el -> ollama-buddy-openai.el
+    ollama-buddy-transient.el -> ollama-buddy-transient.el
+    ollama-buddy-user-prompts.el -> ollama-buddy-user-prompts.el
+    ollama-buddy.el -> ollama-buddy.el
+  ! docs/ollama-buddy.info -> ollama-buddy.info
+  ! docs/ollama-buddy.texi -> ollama-buddy.texi
+Generating ollama-buddy.info
+Created ollama-buddy-20250723.759.tar containing:
+  ollama-buddy-20250723.759/
+  ollama-buddy-20250723.759/dir
+  ollama-buddy-20250723.759/ollama-buddy-awesome.el
+  ollama-buddy-20250723.759/ollama-buddy-claude.el
+  ollama-buddy-20250723.759/ollama-buddy-core.el
+  ollama-buddy-20250723.759/ollama-buddy-curl.el
+  ollama-buddy-20250723.759/ollama-buddy-fabric.el
+  ollama-buddy-20250723.759/ollama-buddy-gemini.el
+  ollama-buddy-20250723.759/ollama-buddy-grok.el
+  ollama-buddy-20250723.759/ollama-buddy-openai.el
+  ollama-buddy-20250723.759/ollama-buddy-pkg.el
+  ollama-buddy-20250723.759/ollama-buddy-transient.el
+  ollama-buddy-20250723.759/ollama-buddy-user-prompts.el
+  ollama-buddy-20250723.759/ollama-buddy.el
+  ollama-buddy-20250723.759/ollama-buddy.info
+ ✓ Success:
+  2025-12-01T23:37:31+0000  ollama-buddy-20250723.759.entry
+  2025-12-01T23:37:31+0000  ollama-buddy-20250723.759.tar
+Built ollama-buddy in 6.982s, finished at 2025-12-01T23:37:32+0000

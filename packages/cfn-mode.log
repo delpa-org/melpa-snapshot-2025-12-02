@@ -1,0 +1,19 @@
+ • Building package cfn-mode (from gitlab:worr/cfn-mode)...
+Updating /mnt/store/melpa/working/cfn-mode/
+Checking out 346324ff624b68bc478204c1ae909147346ba701
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/cfn-mode/
+  to /tmp/cfn-modepiRaz9/cfn-mode-20251123.907
+  ! cfn-mode/cfn-mode.el -> cfn-mode.el
+  ! cfn-mode/cfn-properties.dat -> cfn-properties.dat
+  ! cfn-mode/cfn-resources.dat -> cfn-resources.dat
+Created cfn-mode-20251123.907.tar containing:
+  cfn-mode-20251123.907/
+  cfn-mode-20251123.907/cfn-mode-pkg.el
+  cfn-mode-20251123.907/cfn-mode.el
+  cfn-mode-20251123.907/cfn-properties.dat
+  cfn-mode-20251123.907/cfn-resources.dat
+ ✓ Success:
+  2025-12-02T01:21:35+0000  cfn-mode-20251123.907.entry
+  2025-12-02T01:21:35+0000  cfn-mode-20251123.907.tar
+Built cfn-mode in 5.468s, finished at 2025-12-02T01:21:37+0000
